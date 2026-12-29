@@ -73,7 +73,7 @@ the safe way to run a build.
   service's settings lack), `build_request()` (each service's format), `send()` (retries), `Sender` (one thread,
   in order). The GUI and the CLI both use it.
 - `installer/UnifiStockWatcher.iss`, `UnifiStockWatcher.spec`, `scripts/`: building and releasing.
-- `site/index.html` (+ `site/images/`): the project page; `site/how-it-works/index.html`, a page explaining it. `release-notes/vX.Y.Z.md`: each release's text.
+- `site/index.html` (+ `site/images/`): the project page; `site/how-it-works/index.html`, a page explaining it; `site/privacy/index.html`, the privacy policy. `release-notes/vX.Y.Z.md`: each release's text.
 - Data (never in the repo): `%APPDATA%\UniFi Stock Watcher\` or beside a portable exe: `watched_items.json`,
   `settings.json`, `stock_history.json` (version 2), `category_cache.json`, `unifi-stock-watcher.log`,
   `update.log`.
@@ -335,6 +335,10 @@ idna, certifi, charset-normalizer): check those against the advisory database by
   BreadcrumbList, and images at `../images/`. It's also a test: Google had never crawled the front page, and this
   shows whether it crawls a new URL on the site. Until that's settled, leave the front page as it is, apart from
   its one link to this page. `pages.yml` sends both URLs to IndexNow.
+- **`site/privacy/`** (2026-12-29) is the privacy policy, the `PrivacyUrl` in the winget manifest (a winget moderator
+  asked for one, policy 1.5.1): never move it. It says what the app connects to, what each request carries, how
+  phone alert secrets are stored, each data file and how long it lasts, and the site's analytics. A change to any
+  of those changes the page and its date in the same commit.
 - **SourceForge** (`unifistockwatcher`) mirrors GitHub's release files, never the other way round:
   `packaging/sourceforge/README.md` has the setup, the listing text, categories, screenshot captions and the
   logo. Unlock the project menu (lock icon), gear next to **Files** → **GitHub Integration**, with

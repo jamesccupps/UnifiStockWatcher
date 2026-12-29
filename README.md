@@ -176,10 +176,14 @@ The app talks to two places, and a third if you ask it to:
   downloaded until you click **Install**. Installed copies then run the new installer silently and restart;
   portable copies swap their program files in place and restart, and put everything back if that fails.
 - The service you choose for [alerts on your phone](#alerts-on-your-phone), if you turn them on: each alert, with
-  the product's name, price (and old price, for a price drop) and link, and nothing else.
+  the product's name, price (and old price, for a price drop) and link, and the app's name and version.
 
-It sends nothing about you, your watch list or your PC anywhere. **Report a problem…** opens a GitHub issue form
-with the version filled in, which you can edit and send yourself.
+It has no account and no analytics, and sends nothing to its developer. The store is asked for one product's own
+page only when you click **Check now** on its card, or when a product you watch isn't in the store's categories.
+**Report a problem…** opens a GitHub issue form with the version filled in, which you can edit and send yourself.
+
+The [privacy policy](https://jamesccupps.github.io/UnifiStockWatcher/privacy/) has the details: what each service
+is sent, how phone alert keys are stored, what's kept on your PC, and how to turn off or delete each part.
 
 ## Command-line watcher
 

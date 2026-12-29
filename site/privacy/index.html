@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy: UniFi Stock Watcher</title>
+<meta name="description" content="What UniFi Stock Watcher sends and where it goes, how phone alert keys are stored, what stays on your PC, and how to turn each part off or delete it.">
+<meta name="theme-color" content="#123150">
+<link rel="canonical" href="https://jamesccupps.github.io/UnifiStockWatcher/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="James Cupps">
+<meta property="og:title" content="UniFi Stock Watcher privacy policy">
+<meta property="og:description" content="What UniFi Stock Watcher sends and where it goes, how phone alert keys are stored, what stays on your PC, and how to turn each part off or delete it.">
+<meta property="og:url" content="https://jamesccupps.github.io/UnifiStockWatcher/privacy/">
+<meta property="og:image" content="https://jamesccupps.github.io/UnifiStockWatcher/images/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="UniFi Stock Watcher: Ubiquiti Store restock alerts">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../images/icon.png">
+<link rel="apple-touch-icon" href="../images/icon.png">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "James Cupps", "item": "https://jamesccupps.github.io/" },
+    { "@type": "ListItem", "position": 2, "name": "UniFi Stock Watcher", "item": "https://jamesccupps.github.io/UnifiStockWatcher/" },
+    { "@type": "ListItem", "position": 3, "name": "Privacy policy", "item": "https://jamesccupps.github.io/UnifiStockWatcher/privacy/" }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f8fa; --panel: #ffffff; --text: #1b2129; --muted: #59636f; --line: #dfe4ea;
+    --accent: #0b63b6; --code: #eef1f5; --hero: linear-gradient(160deg, #123150 0%, #0e141b 100%);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111417; --panel: #1a1e23; --text: #e6e9ee; --muted: #9aa4b1; --line: #2a3038; --accent: #5aaaf7; --code: #22272e; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 "Segoe UI", system-ui, -apple-system, Ubuntu, "DejaVu Sans", sans-serif; }
+  a { color: var(--accent); }
+  code { background: var(--code); border-radius: 4px; padding: 1px 5px; font: 14px Consolas, "DejaVu Sans Mono", monospace; overflow-wrap: anywhere; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header.hero { background: var(--hero); color: #fff; padding: 28px 0 40px; }
+  .crumbs { font-size: 14px; color: #a9c3dd; margin: 0 0 22px; }
+  .crumbs a { color: #d8e8f7; }
+  .crumbs span[aria-hidden] { margin: 0 6px; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 56px; height: 56px; }
+  .brand h1 { margin: 0; font-size: 38px; font-weight: 600; letter-spacing: -0.5px; line-height: 1.1; }
+  .tagline { font-size: 20px; margin: 16px 0 22px; max-width: 760px; }
+  .date { font-size: 15px; color: #a9c3dd; margin: 0 0 22px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 8px; font-weight: 600;
+         text-decoration: none; background: #fff; color: #123150; font-size: 17px; }
+  .btn:hover { background: #e6f0fa; }
+  .btn.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.45); font-weight: 500; font-size: 15px; padding: 10px 16px; }
+  .btn.ghost:hover { background: rgba(255,255,255,.1); }
+  .btn small { font-weight: 400; opacity: .75; font-size: 13px; }
+  section { padding: 44px 0 8px; }
+  h2 { font-size: 26px; margin: 0 0 18px; }
+  h3 { font-size: 19px; margin: 26px 0 8px; }
+  .prose { max-width: 760px; }
+  .prose p, .prose li { color: var(--text); }
+  .prose ul, .prose ol { padding-left: 22px; }
+  .prose li + li { margin-top: 8px; }
+  .toc { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-top: 36px; max-width: 760px; }
+  .toc h2 { font-size: 17px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 32px; }
+  .toc li { break-inside: avoid; margin: 2px 0; }
+  .table { overflow-x: auto; margin: 18px 0; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; }
+  tr + tr > *, tbody tr > * { border-top: 1px solid var(--line); }
+  thead th { color: var(--muted); font-size: 14px; font-weight: 600; }
+  tbody th { font-weight: 600; }
+  th small { color: var(--muted); font-weight: 400; }
+  tbody th code { white-space: nowrap; overflow-wrap: normal; }
+  .note { color: var(--muted); font-size: 14px; margin: 14px 0 0; }
+  .back { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; max-width: 760px; }
+  .back p { margin: 0; }
+  .back p + p { margin-top: 8px; }
+  footer { color: var(--muted); font-size: 14px; padding: 40px 0 50px; border-top: 1px solid var(--line); margin-top: 44px; }
+  footer p { margin: 0 0 6px; }
+  @media (max-width: 600px) {
+    header.hero { padding: 22px 0 28px; }
+    .brand h1 { font-size: 30px; }
+    .brand img { width: 48px; height: 48px; }
+    .tagline { font-size: 18px; }
+    .toc ol { columns: 1; }
+    table { min-width: 0; }
+    thead { display: none; }
+    tbody tr, tbody th, tbody td { display: block; }
+    tbody tr > * { border-top: 0; padding-bottom: 0; }
+    tbody tr { padding-bottom: 12px; }
+    tbody tr + tr { border-top: 1px solid var(--line); }
+    tbody td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 13px; }
+  }
+
+  /* More tools from James Cupps */
+  .jc-more-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .jc-more-grid a { display: block; text-decoration: none; background: var(--panel, var(--card, transparent)); border: 1px solid var(--line, rgba(127,127,127,.3));
+                    border-radius: 10px; padding: 14px 16px; color: var(--text, inherit); }
+  .jc-more-grid a:hover { border-color: var(--accent, currentColor); }
+  .jc-more-grid b { display: block; color: var(--accent, inherit); }
+  .jc-more-grid span { color: var(--muted, inherit); font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://jamesccupps.github.io/">James Cupps</a><span aria-hidden="true">›</span><a href="../">UniFi Stock Watcher</a><span aria-hidden="true">›</span><span aria-current="page">Privacy policy</span></nav>
+    <div class="brand"><img width="56" height="56" src="../images/icon.png" alt=""><h1>Privacy policy</h1></div>
+    <p class="tagline">What UniFi Stock Watcher sends and where it goes, what stays on your PC, and how to turn each part off.</p>
+    <p class="date">In effect from <time datetime="2026-12-29">December 29, 2026</time></p>
+    <div class="actions">
+      <a class="btn ghost" href="../">Back to UniFi Stock Watcher</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <ol>
+      <li><a href="#summary">In short</a></li>
+      <li><a href="#connections">What the app connects to</a></li>
+      <li><a href="#phone">Alerts on your phone</a></li>
+      <li><a href="#credentials">Addresses, keys and tokens</a></li>
+      <li><a href="#retention">What's kept, and deleting it</a></li>
+      <li><a href="#controls">Your controls</a></li>
+      <li><a href="#website">This website and downloads</a></li>
+      <li><a href="#contact">Questions and changes</a></li>
+    </ol>
+  </nav>
+
+  <section id="summary" class="prose">
+    <h2>In short</h2>
+    <p>This policy covers UniFi Stock Watcher (the Windows app and its command-line watcher) and this website. James Cupps makes both, as a free, open-source project.</p>
+    <ul>
+      <li>The app has no account, no ads, no analytics and no crash reporting. There's no server behind it, and <strong>it sends nothing to James Cupps</strong>.</li>
+      <li>Your watch list, settings and history are files on your PC.</li>
+      <li>The app connects to the Ubiquiti Store, to GitHub for updates, and to a phone alert service <strong>only if you set one up</strong>.</li>
+      <li>Nothing is sold, or shared for advertising.</li>
+    </ul>
+  </section>
+
+  <section id="connections" class="prose">
+    <h2>What the app connects to</h2>
+    <p>Any service you connect to over the internet sees your IP address and the time. Beyond that, this is what the app sends. Apart from an address or key you enter for phone alerts, none of it identifies you: not your name, your email address, your PC's name or an ID for your copy of the app.</p>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">Where</th><th scope="col">When</th><th scope="col">What it's sent</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row">Ubiquiti Store<br><small>store.ui.com</small></th>
+            <td data-label="When">On every check, and when you open <strong>Add products…</strong></td>
+            <td data-label="What it's sent">Requests for the store's public home and category pages, the same for everyone. A single product's page is requested only when you click <strong>Check now</strong> on its card, or when a product you watch isn't in the store's categories. That tells the store someone at your IP address is looking at that product.</td>
+          </tr>
+          <tr>
+            <th scope="row">The store, in your browser</th>
+            <td data-label="When">When a product comes back in stock, or when you open one</td>
+            <td data-label="What it's sent">The app opens the product's page in your browser. From there it's an ordinary visit to the store, with your browser's own cookies and sign-in.</td>
+          </tr>
+          <tr>
+            <th scope="row">GitHub<br><small>github.com</small></th>
+            <td data-label="When">Once a day to look for an update, when you click <strong>Check for updates</strong>, and when you click <strong>Install</strong></td>
+            <td data-label="What it's sent">A request for the latest release's <code>latest.json</code>, then the download if you install it.</td>
+          </tr>
+          <tr>
+            <th scope="row">Your phone alert service</th>
+            <td data-label="When">Only if you turn on phone alerts: for each alert, and when you click <strong>Send a test</strong></td>
+            <td data-label="What it's sent">The alert, and the address or key you entered. See <a href="#phone">Alerts on your phone</a>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Cookies the store sets on the app's own requests are held in memory while the app runs, and are never saved. If you run the app from its source code and Python's <code>requests</code> package is missing, it's installed from PyPI, the Python package site.</p>
+  </section>
+
+  <section id="phone" class="prose">
+    <h2>Alerts on your phone</h2>
+    <p>Phone alerts are <strong>off until you turn them on</strong> and enter an address or key for the service you choose. Your PC then sends each alert straight to that service. An alert contains:</p>
+    <ul>
+      <li>the product's name (with a ★ if it's a favorite), its price, and the old price for a price drop</li>
+      <li>which country's store it's on, and a link to the product's page</li>
+      <li>the app's name and version</li>
+    </ul>
+    <p>Alerts sent to <strong>any address</strong> as JSON also carry the time and the product's ID in the store. The <a href="https://github.com/jamesccupps/UnifiStockWatcher#alerts-on-your-phone">README</a> lists every field.</p>
+    <p>The service you choose handles the alert under its own privacy policy, which also says how long it keeps it:</p>
+    <ul>
+      <li><strong>ntfy</strong>: <a href="https://docs.ntfy.sh/privacy/">privacy policy</a>. Anyone who knows a topic's name can read its alerts, unless the topic is protected, so choose a name nobody would guess. ntfy.sh says it keeps messages for 12 hours by default. If you use a server of your own, the alerts go there instead.</li>
+      <li><strong>Pushover</strong>: <a href="https://pushover.net/privacy">privacy policy</a></li>
+      <li><strong>Discord</strong>: <a href="https://discord.com/privacy">privacy policy</a>. Everyone who can read the channel sees the alerts.</li>
+      <li><strong>Slack</strong>: <a href="https://slack.com/trust/privacy/privacy-policy">privacy policy</a>. Everyone who can read the channel sees the alerts.</li>
+      <li><strong>Any address</strong>: whoever runs the server you enter.</li>
+    </ul>
+  </section>
+
+  <section id="credentials" class="prose">
+    <h2>Addresses, keys and tokens</h2>
+    <p>Phone alerts need a secret from you: an ntfy topic address (and an access token, if the topic is protected), a Pushover user key and API token, a Discord or Slack webhook address, or an address of your own.</p>
+    <ul>
+      <li><strong>They're stored on your PC</strong>, in <code>settings.json</code> in the app's data folder. They aren't encrypted, so anyone who can open your files can read them.</li>
+      <li><strong>Each is sent only to the service it belongs to.</strong> Pushover, Discord and Slack are always reached over an encrypted connection (HTTPS). For ntfy and any address, use one that starts with <code>https://</code>: the app also accepts <code>http://</code>, for servers on your own network, and that isn't encrypted.</li>
+      <li><strong>They stay out of everything else</strong>: the log, the Activity view and an exported watch list. Messages name only the service or its host.</li>
+      <li><strong>To remove one</strong>, clear its box in <strong>Settings → Alerts on your phone</strong>. Turning phone alerts off keeps what you entered. To make a key useless wherever it is, also delete the webhook, token or topic at the service.</li>
+    </ul>
+    <p>The app never asks for your Ubiquiti account or any other password.</p>
+  </section>
+
+  <section id="retention" class="prose">
+    <h2>What's kept, and deleting it</h2>
+    <p>The app keeps these files in <code>%APPDATA%\UniFi Stock Watcher</code>, or beside the program for the portable copy. <strong>Settings → About → Open folder</strong> opens it.</p>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">File</th><th scope="col">What's in it</th><th scope="col">How long</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>watched_items.json</code></th><td data-label="What's in it">The products you watch</td><td data-label="How long">Until you remove them</td></tr>
+          <tr><th scope="row"><code>settings.json</code></th><td data-label="What's in it">Your settings, with any phone alert address or key</td><td data-label="How long">Until you change them</td></tr>
+          <tr><th scope="row"><code>stock_history.json</code></th><td data-label="What's in it">Stock and price changes</td><td data-label="How long">The latest 5,000, or until you click <strong>Clear history</strong></td></tr>
+          <tr><th scope="row"><code>category_cache.json</code></th><td data-label="What's in it">The store's list of categories</td><td data-label="How long">Refreshed daily</td></tr>
+          <tr><th scope="row"><code>unifi-stock-watcher.log</code></th><td data-label="What's in it">What the app did, including the names of products you watch</td><td data-label="How long">About 1 MB, then the oldest part is dropped</td></tr>
+          <tr><th scope="row"><code>update.log</code></th><td data-label="What's in it">The steps of a portable copy's updates</td><td data-label="How long">Until you delete it</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>To delete all of it</strong>, quit the app and delete that folder. Uninstalling removes the program but leaves the folder, so that installing again finds your watch list.</p>
+    <p>James Cupps holds no data from your copy of the app, so there's nothing to ask to see or delete. For what the store, GitHub or a phone alert service holds, ask them.</p>
+  </section>
+
+  <section id="controls" class="prose">
+    <h2>Your controls</h2>
+    <ul>
+      <li><strong>Requests to the store</strong>: <strong>Stop watching</strong>, or quit the app. <strong>Settings → Watching</strong> sets how often it checks.</li>
+      <li><strong>Opening your browser</strong>: <strong>Settings → Alerts → Open the product's page</strong>. It's on by default.</li>
+      <li><strong>The daily update check</strong>: <strong>Settings → Updates → Check for updates automatically</strong>. It's on by default.</li>
+      <li><strong>Phone alerts</strong>: <strong>Settings → Alerts on your phone → Send alerts to your phone</strong>. It's off by default, and turning it off again stops them at once.</li>
+      <li><strong>Reporting a problem</strong>: <strong>Report…</strong> opens a GitHub issue form in your browser with the app's version filled in. Nothing is sent until you submit it. Issues are public, so check a log before you attach it.</li>
+    </ul>
+  </section>
+
+  <section id="website" class="prose">
+    <h2>This website and downloads</h2>
+    <ul>
+      <li><strong>GitHub</strong> hosts this website and the downloads. It <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitors' IP addresses</a> for security, and handles them under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The front page also asks GitHub for the latest version number. What James Cupps sees there is totals, such as how many times each file was downloaded.</li>
+      <li><strong>Cloudflare Web Analytics</strong> counts visits to these pages. It sets no cookies. It's sent the page's address, the page you came from and how fast the page loaded, and James Cupps sees totals, not individual visitors. Cloudflare's <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a> applies. The app itself doesn't use it.</li>
+      <li><strong>The Ubiquiti Store</strong> is Ubiquiti's own site, under <a href="https://www.ui.com/legal/privacypolicy/">Ubiquiti's privacy policy</a>. This project isn't connected with Ubiquiti.</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="prose">
+    <h2>Questions and changes</h2>
+    <p>Ask a question in a <a href="https://github.com/jamesccupps/UnifiStockWatcher/issues">GitHub issue</a>, which is public. For anything private, use the repository's <a href="https://github.com/jamesccupps/UnifiStockWatcher/security/advisories/new">private report form</a>, which only the maintainer sees.</p>
+    <p>If the app starts sending or keeping something new, this page changes with it, along with the date at the top. Every earlier version is in the <a href="https://github.com/jamesccupps/UnifiStockWatcher/commits/main/site/privacy/index.html">page's history on GitHub</a>, and the app's source code is there to check it against.</p>
+  </section>
+
+  <section>
+    <div class="back">
+      <p><a href="../">Back to UniFi Stock Watcher</a>, or see <a href="../how-it-works/">how it works</a>.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="jc-more">
+    <h2 id="jc-more">More tools from James Cupps</h2>
+    <div class="jc-more-grid">
+      <a href="https://jamesccupps.github.io/UnifiCameraViewer/"><b>Protect Panes</b><span>UniFi Protect live view, a window per camera</span></a>
+      <a href="https://jamesccupps.github.io/PingerPlot/"><b>PingerPlot</b><span>Continuous traceroute: where on the path it goes wrong</span></a>
+      <a href="https://jamesccupps.github.io/NetSentinel/"><b>NetSentinel</b><span>Network monitor and intrusion detection for Windows</span></a>
+      <a href="https://jamesccupps.github.io/IDS-Pi/"><b>IDS-Pi</b><span>Home-network intrusion detection on a Raspberry Pi 5</span></a>
+      <a href="https://jamesccupps.github.io/Slate/"><b>Slate</b><span>A text editor for files of any size</span></a>
+      <a href="https://jamesccupps.github.io/"><b>Everything else</b><span>Every project, on one page</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>UniFi Stock Watcher is free and open source under the MIT license, made by <a href="https://jamesccupps.github.io/">James Cupps</a>. <a href="https://github.com/jamesccupps/UnifiStockWatcher">github.com/jamesccupps/UnifiStockWatcher</a></p>
+    <p>An independent project, not made, endorsed or supported by Ubiquiti. UniFi is a trademark of Ubiquiti Inc.</p>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f6ece1ad4b974c3dab36135a09e60ca4"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

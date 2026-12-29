@@ -74,6 +74,7 @@ PackageLocale: en-US
 Publisher: James Cupps
 PublisherUrl: https://github.com/jamesccupps
 PublisherSupportUrl: {REPO}/issues
+PrivacyUrl: https://jamesccupps.github.io/UnifiStockWatcher/privacy/
 Author: James Cupps
 PackageName: UniFi Stock Watcher
 PackageUrl: https://jamesccupps.github.io/UnifiStockWatcher/
